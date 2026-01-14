@@ -1,0 +1,32 @@
+Exporter version: 2.93.5, Blender version: 3.6.5
+========= Conversion from Blender to Babylon.js =========
+	Scene settings used :
+		Inline textures     :  false
+		Material Type       :  PBR
+		Positions Precision :  4
+		Normals Precision   :  3
+		UVs Precision       :  3
+		Vert Color Precision:  3
+		Mat Weight Precision:  2
+		Keep Z-up r-handed  :  no
+		Texture directory   :  C:\Users\chalex0\Documents\GitHub\LegacyShell\assetsForLegacyShell\mcblocks\
+	Python World class constructor completed
+	WARNING: No active camera has been assigned, or is not in a currently enabled collection
+	processing begun of mesh:  generic.grass.full
+		processing begun of material:  map.default
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+
+ERROR: UN-EXCEPTED NODE TYPE(SHADERNODEMIX).  CANNOT CONTINUE.
+
+========= An error was encountered =========
+  File "C:\Users\chalex0\AppData\Roaming\Blender Foundation\Blender\3.6\scripts\addons\babylon_js\json_exporter.py", line 116, in execute
+    mesh = Mesh(object, scene, self)
+  File "C:\Users\chalex0\AppData\Roaming\Blender Foundation\Blender\3.6\scripts\addons\babylon_js\mesh.py", line 150, in __init__
+    recipe = BakingRecipe(bpyMesh, exporter)
+  File "C:\Users\chalex0\AppData\Roaming\Blender Foundation\Blender\3.6\scripts\addons\babylon_js\materials\baking_recipe.py", line 105, in __init__
+    self.bakedMaterial.bake(bpyMesh, self)
+  File "C:\Users\chalex0\AppData\Roaming\Blender Foundation\Blender\3.6\scripts\addons\babylon_js\materials\material.py", line 145, in bake
+    tileXHold = render.tile_x
+ERROR:  'RenderSettings' object has no attribute 'tile_x'
+========= end of processing =========
+elapsed time:  0 min, 0.007 secs

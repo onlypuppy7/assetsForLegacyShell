@@ -1,0 +1,1875 @@
+Exporter version: 2.93.5, Blender version: 2.93.9
+========= Conversion from Blender to Babylon.js =========
+	Scene settings used :
+		Inline textures     :  false
+		Material Type       :  PBR
+		Positions Precision :  4
+		Normals Precision   :  3
+		UVs Precision       :  3
+		Vert Color Precision:  3
+		Mat Weight Precision:  2
+		Keep Z-up r-handed  :  no
+		Texture directory   :  C:\Users\chalex0\Documents\GitHub\LegacyShell\assetsForLegacyShell\mcblocks\
+	Python World class constructor completed
+	WARNING: No active camera has been assigned, or is not in a currently enabled collection
+	processing begun of mesh:  town.shop4-crnr.obb
+		processing begun of material:  map.09 - Default.060
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_shop4_crnr_obb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.6808 secs
+		Custom split normals with tangents being used
+		num positions      :  561
+		num normals        :  561
+		num tangents       :  2244
+		num uvs            :  1122
+		num uvs2           :  0
+		num colors         :  2244
+		num triangles      :  253
+	processing begun of mesh:  town.shop4-crnr.trunk
+		processing begun of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  generic.green-block.full
+		processing begun of material:  map.default.006
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_green_block_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 3.8107 secs
+		Custom split normals with tangents being used
+		num positions      :  105
+		num normals        :  105
+		num tangents       :  420
+		num uvs            :  210
+		num uvs2           :  0
+		num colors         :  420
+		num triangles      :  60
+	processing begun of mesh:  town.shop3.full
+		processing begun of material:  map.09 - Default.040
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_shop3_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 7.2747 secs
+		Custom split normals with tangents being used
+		num positions      :  1104
+		num normals        :  1104
+		num tangents       :  4416
+		num uvs            :  2208
+		num uvs2           :  0
+		num colors         :  4416
+		num triangles      :  518
+	processing begun of mesh:  town.stairs2.wedge
+		processing begun of material:  map.09 - Default.035
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_stairs2_wedge_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.8225 secs
+		Custom split normals with tangents being used
+		num positions      :  593
+		num normals        :  593
+		num tangents       :  2372
+		num uvs            :  1186
+		num uvs2           :  0
+		num colors         :  2372
+		num triangles      :  252
+	processing begun of mesh:  town.shop1.full
+		processing begun of material:  map.09 - Default.009
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_shop1_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 7.4733 secs
+		Custom split normals with tangents being used
+		num positions      :  1039
+		num normals        :  1039
+		num tangents       :  4156
+		num uvs            :  2078
+		num uvs2           :  0
+		num colors         :  4156
+		num triangles      :  526
+	processing begun of mesh:  town.stairs.wedge
+		processing begun of material:  map.09 - Default.059
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_stairs_wedge_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.9667 secs
+		Custom split normals with tangents being used
+		num positions      :  602
+		num normals        :  602
+		num tangents       :  2408
+		num uvs            :  1204
+		num uvs2           :  0
+		num colors         :  2408
+		num triangles      :  240
+	processing begun of mesh:  town.shop4.full
+		processing begun of material:  map.09 - Default.057
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_shop4_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 8.5837 secs
+		Custom split normals with tangents being used
+		num positions      :  1140
+		num normals        :  1140
+		num tangents       :  4560
+		num uvs            :  2280
+		num uvs2           :  0
+		num colors         :  4560
+		num triangles      :  562
+	processing begun of mesh:  town.shop2.full
+		processing begun of material:  map.09 - Default.055
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_shop2_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 7.8905 secs
+		Custom split normals with tangents being used
+		num positions      :  1226
+		num normals        :  1226
+		num tangents       :  4904
+		num uvs            :  2452
+		num uvs2           :  0
+		num colors         :  4904
+		num triangles      :  642
+	processing begun of mesh:  town.shop2-crnr.obb
+		processing begun of material:  map.09 - Default.051
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_shop2_crnr_obb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.1543 secs
+		Custom split normals with tangents being used
+		num positions      :  431
+		num normals        :  431
+		num tangents       :  1724
+		num uvs            :  862
+		num uvs2           :  0
+		num colors         :  1724
+		num triangles      :  215
+	processing begun of mesh:  town.shop2-crnr.trunk
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  shipyard.crate-wood.full
+		processing begun of material:  map.09 - Default.011
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture shipyard_crate_wood_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.3977 secs
+		Custom split normals with tangents being used
+		num positions      :  480
+		num normals        :  480
+		num tangents       :  1920
+		num uvs            :  960
+		num uvs2           :  0
+		num colors         :  1920
+		num triangles      :  212
+	processing begun of mesh:  town.chimney.aabb
+		processing begun of material:  map.09 - Default.106
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_chimney_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 7.9913 secs
+		Custom split normals with tangents being used
+		num positions      :  546
+		num normals        :  546
+		num tangents       :  2184
+		num uvs            :  1092
+		num uvs2           :  0
+		num colors         :  2184
+		num triangles      :  284
+	processing begun of mesh:  town.chimney.trunk
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  generic.metal-ladder.ladder
+		processing begun of material:  map.default.005
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_metal_ladder_ladder_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.3383 secs
+		Custom split normals with tangents being used
+		num positions      :  100
+		num normals        :  100
+		num tangents       :  400
+		num uvs            :  200
+		num uvs2           :  0
+		num colors         :  400
+		num triangles      :  56
+	processing begun of mesh:  Cube.023
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  town.street.full
+		processing begun of material:  map.09 - Default.105
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_street_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.8347 secs
+		Custom split normals with tangents being used
+		num positions      :  842
+		num normals        :  842
+		num tangents       :  3368
+		num uvs            :  1684
+		num uvs2           :  0
+		num colors         :  3368
+		num triangles      :  528
+	processing begun of mesh:  town.fire-escape-corner.aabb.soft
+		processing begun of material:  map.09 - Default.104
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_fire_escape_corner_aabb_soft_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 2.2813 secs
+		Custom split normals with tangents being used
+		num positions      :  328
+		num normals        :  328
+		num tangents       :  1312
+		num uvs            :  656
+		num uvs2           :  0
+		num colors         :  1312
+		num triangles      :  184
+	processing begun of mesh:  town.fire-escape-corner.trunk
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  24
+		num normals        :  24
+		num tangents       :  96
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  shipyard.container-orange.full
+		processing begun of material:  map.default.010
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture shipyard_container_orange_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.8841 secs
+		Custom split normals with tangents being used
+		num positions      :  504
+		num normals        :  504
+		num tangents       :  2016
+		num uvs            :  1008
+		num uvs2           :  0
+		num colors         :  2016
+		num triangles      :  348
+	processing begun of mesh:  town.fire-escape-bridge.aabb.soft
+		processing begun of material:  map.09 - Default.103
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_fire_escape_bridge_aabb_soft_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 7.2554 secs
+		Custom split normals with tangents being used
+		num positions      :  288
+		num normals        :  288
+		num tangents       :  1152
+		num uvs            :  576
+		num uvs2           :  0
+		num colors         :  1152
+		num triangles      :  144
+	processing begun of mesh:  town.fire-escape-bridge.trunk
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  castle.brick-small.aabb
+		processing begun of material:  map.09 - Default.000
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_brick_small_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 7.2536 secs
+		Custom split normals with tangents being used
+		num positions      :  416
+		num normals        :  416
+		num tangents       :  1664
+		num uvs            :  832
+		num uvs2           :  0
+		num colors         :  1664
+		num triangles      :  348
+	processing begun of mesh:  Cube.022
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  town.shrub_01.aabb
+		processing begun of material:  map.09 - Default.102
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_shrub_01_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.5449 secs
+		Custom split normals with tangents being used
+		num positions      :  456
+		num normals        :  456
+		num tangents       :  1824
+		num uvs            :  912
+		num uvs2           :  0
+		num colors         :  1824
+		num triangles      :  334
+	processing begun of mesh:  town.shrub_01.trunk
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  scifi.ceiling-corner.obb
+		processing begun of material:  map.09 - Default.022
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_ceiling_corner_obb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.7044 secs
+		Custom split normals with tangents being used
+		num positions      :  572
+		num normals        :  572
+		num tangents       :  2288
+		num uvs            :  1144
+		num uvs2           :  0
+		num colors         :  2288
+		num triangles      :  243
+		WARNING: # of 0 area faces found:  1
+	processing begun of mesh:  Cube.017
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  town.newspaperbin.aabb
+		processing begun of material:  map.09 - Default.013
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_newspaperbin_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.0285 secs
+		Custom split normals with tangents being used
+		num positions      :  428
+		num normals        :  428
+		num tangents       :  1712
+		num uvs            :  856
+		num uvs2           :  0
+		num colors         :  1712
+		num triangles      :  188
+	processing begun of mesh:  town.newspaperbin.trunk
+		processing begun of material:  map.09 - Default.020
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  town.newspaperbin.limb
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  shipyard.container-green.full
+		processing begun of material:  map.default.009
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture shipyard_container_green_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.7129 secs
+		Custom split normals with tangents being used
+		num positions      :  742
+		num normals        :  742
+		num tangents       :  2968
+		num uvs            :  1484
+		num uvs2           :  0
+		num colors         :  2968
+		num triangles      :  348
+	processing begun of mesh:  generic.grass.full
+		processing begun of material:  map.default
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_grass_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.8363 secs
+		Custom split normals with tangents being used
+		num positions      :  104
+		num normals        :  104
+		num tangents       :  416
+		num uvs            :  208
+		num uvs2           :  0
+		num colors         :  416
+		num triangles      :  46
+	processing begun of mesh:  town.fire-escape-bridge-con.aabb.soft
+		processing begun of material:  map.09 - Default.082
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_fire_escape_bridge_con_aabb_soft_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.6511 secs
+		Custom split normals with tangents being used
+		num positions      :  512
+		num normals        :  512
+		num tangents       :  2048
+		num uvs            :  1024
+		num uvs2           :  0
+		num colors         :  2048
+		num triangles      :  256
+	processing begun of mesh:  town.fire-escape-bridge-con.trunk
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  town.fire-escape-bridge-con.limb
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  generic.propane-tank.obb
+		processing begun of material:  map.default.014
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_propane_tank_obb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.8482 secs
+		Custom split normals with tangents being used
+		num positions      :  350
+		num normals        :  350
+		num tangents       :  1400
+		num uvs            :  700
+		num uvs2           :  0
+		num colors         :  1400
+		num triangles      :  224
+	processing begun of mesh:  Cube.019
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  Cube.021
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  Cube.020
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  generic.pavement.full
+		processing begun of material:  map.default
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_pavement_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.9753 secs
+		Custom split normals with tangents being used
+		num positions      :  24
+		num normals        :  24
+		num tangents       :  96
+		num uvs            :  48
+		num uvs2           :  0
+		num colors         :  96
+		num triangles      :  12
+	processing begun of mesh:  town.dumpster.obb
+		processing begun of material:  map.09 - Default.071
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_dumpster_obb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.8821 secs
+		Custom split normals with tangents being used
+		num positions      :  720
+		num normals        :  720
+		num tangents       :  2880
+		num uvs            :  1440
+		num uvs2           :  0
+		num colors         :  2880
+		num triangles      :  412
+	processing begun of mesh:  town.dumpster.trunk
+		processing begun of material:  map.09 - Default.053
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  town.dumpster.limb
+		processing begun of material:  map.09 - Default.054
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  nature.tree-01.aabb
+		processing begun of material:  map.default.013
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture nature_tree_01_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.8847 secs
+		Custom split normals with tangents being used
+		num positions      :  419
+		num normals        :  419
+		num tangents       :  1676
+		num uvs            :  838
+		num uvs2           :  0
+		num colors         :  1676
+		num triangles      :  212
+	processing begun of mesh:  Cube.018
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  nature.tree-03.full.verysoft
+		processing begun of material:  map.09 - Default.033
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture nature_tree_03_full_verysoft_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.1393 secs
+		Custom split normals with tangents being used
+		num positions      :  349
+		num normals        :  349
+		num tangents       :  1396
+		num uvs            :  698
+		num uvs2           :  0
+		num colors         :  1396
+		num triangles      :  274
+	processing begun of mesh:  town.firehyrdrant.aabb
+		processing begun of material:  map.09 - Default.062
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_firehyrdrant_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.3557 secs
+		Custom split normals with tangents being used
+		num positions      :  784
+		num normals        :  784
+		num tangents       :  3136
+		num uvs            :  1568
+		num uvs2           :  0
+		num colors         :  3136
+		num triangles      :  497
+	processing begun of mesh:  town.firehydrant.trunk
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  generic.siding.full
+		processing begun of material:  map.default.012
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_siding_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 7.0782 secs
+		Custom split normals with tangents being used
+		num positions      :  372
+		num normals        :  372
+		num tangents       :  1488
+		num uvs            :  744
+		num uvs2           :  0
+		num colors         :  1488
+		num triangles      :  174
+	processing begun of mesh:  town.awning2.aabb
+		processing begun of material:  map.09 - Default.041
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_awning2_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.9677 secs
+		Custom split normals with tangents being used
+		num positions      :  286
+		num normals        :  286
+		num tangents       :  1144
+		num uvs            :  572
+		num uvs2           :  0
+		num colors         :  1144
+		num triangles      :  204
+	processing begun of mesh:  town.awning2.trunk
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  26
+		num normals        :  26
+		num tangents       :  104
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  scifi.pipes.full
+		processing begun of material:  map.09 - Default.031
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_pipes_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.1963 secs
+		Custom split normals with tangents being used
+		num positions      :  1062
+		num normals        :  1062
+		num tangents       :  4248
+		num uvs            :  2124
+		num uvs2           :  0
+		num colors         :  4248
+		num triangles      :  496
+	processing begun of mesh:  town.fire-escape.ladder.soft
+		processing begun of material:  map.09 - Default.029
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_fire_escape_ladder_soft_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.869 secs
+		Custom split normals with tangents being used
+		num positions      :  144
+		num normals        :  144
+		num tangents       :  576
+		num uvs            :  288
+		num uvs2           :  0
+		num colors         :  576
+		num triangles      :  72
+	processing begun of mesh:  Box002
+		processing begun of material:  map.09 - Default.032
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  scifi.crate.full
+		processing begun of material:  map.09 - Default.030
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_crate_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.1286 secs
+		Custom split normals with tangents being used
+		num positions      :  729
+		num normals        :  729
+		num tangents       :  2916
+		num uvs            :  1458
+		num uvs2           :  0
+		num colors         :  2916
+		num triangles      :  442
+	processing begun of mesh:  Cube.024
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  town.fire-escape.aabb.soft
+		processing begun of material:  map.09 - Default.005
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_fire_escape_aabb_soft_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.2455 secs
+		Custom split normals with tangents being used
+		num positions      :  376
+		num normals        :  376
+		num tangents       :  1504
+		num uvs            :  752
+		num uvs2           :  0
+		num colors         :  1504
+		num triangles      :  188
+	processing begun of mesh:  town.fire-escape.trunk
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  generic.concrete.full
+		processing begun of material:  map.default
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_concrete_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.5201 secs
+		Custom split normals with tangents being used
+		num positions      :  88
+		num normals        :  88
+		num tangents       :  352
+		num uvs            :  176
+		num uvs2           :  0
+		num colors         :  352
+		num triangles      :  46
+	processing begun of mesh:  town.awning1.aabb
+		processing begun of material:  map.09 - Default.058
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture town_awning1_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 7.0998 secs
+		Custom split normals with tangents being used
+		num positions      :  495
+		num normals        :  495
+		num tangents       :  1980
+		num uvs            :  990
+		num uvs2           :  0
+		num colors         :  1980
+		num triangles      :  244
+		WARNING: # of 0 area faces found:  2
+	processing begun of mesh:  town.awning.trunk
+		processing begun of material:  map.09 - Default.034
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  scifi.robot-taxi.aabb
+		processing begun of material:  map.09 - Default.021
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_robot_taxi_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.9121 secs
+		Custom split normals with tangents being used
+		num positions      :  439
+		num normals        :  439
+		num tangents       :  1756
+		num uvs            :  878
+		num uvs2           :  0
+		num colors         :  1756
+		num triangles      :  236
+	processing begun of mesh:  Cube.016
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  castle.brick-capped.full
+		processing begun of material:  map.09 - Default.050
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_brick_capped_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.642 secs
+		Custom split normals with tangents being used
+		num positions      :  568
+		num normals        :  568
+		num tangents       :  2272
+		num uvs            :  1136
+		num uvs2           :  0
+		num colors         :  2272
+		num triangles      :  338
+	processing begun of mesh:  castle.brick.full
+		processing begun of material:  map.09 - Default.044
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_brick_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.9727 secs
+		Custom split normals with tangents being used
+		num positions      :  502
+		num normals        :  502
+		num tangents       :  2008
+		num uvs            :  1004
+		num uvs2           :  0
+		num colors         :  2008
+		num triangles      :  278
+	processing begun of mesh:  castle.brick-arch-center.aabb
+		processing begun of material:  map.09 - Default.043
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_brick_arch_center_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 7.3798 secs
+		Custom split normals with tangents being used
+		num positions      :  1220
+		num normals        :  1220
+		num tangents       :  4880
+		num uvs            :  2440
+		num uvs2           :  0
+		num colors         :  4880
+		num triangles      :  568
+	processing begun of mesh:  Cube.001
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  Cube.002
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  scifi.ground.full
+		processing begun of material:  map.09 - Default.002
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_ground_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.4015 secs
+		Custom split normals with tangents being used
+		num positions      :  677
+		num normals        :  677
+		num tangents       :  2708
+		num uvs            :  1354
+		num uvs2           :  0
+		num colors         :  2708
+		num triangles      :  312
+	processing begun of mesh:  generic.barricade.aabb
+		processing begun of material:  map.default.002
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_barricade_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.9779 secs
+		Custom split normals with tangents being used
+		num positions      :  72
+		num normals        :  72
+		num tangents       :  288
+		num uvs            :  144
+		num uvs2           :  0
+		num colors         :  288
+		num triangles      :  36
+	processing begun of mesh:  Cube.025
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  castle.stairs.wedge
+		processing begun of material:  map.09 - Default.042
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_stairs_wedge_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 7.6558 secs
+		Custom split normals with tangents being used
+		num positions      :  1406
+		num normals        :  1406
+		num tangents       :  5624
+		num uvs            :  2812
+		num uvs2           :  0
+		num colors         :  5624
+		num triangles      :  712
+		WARNING: # of 0 area faces found:  2
+	processing begun of mesh:  castle.gray-brick-half.aabb
+		processing begun of material:  map.09 - Default.025
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_gray_brick_half_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.2966 secs
+		Custom split normals with tangents being used
+		num positions      :  399
+		num normals        :  399
+		num tangents       :  1596
+		num uvs            :  798
+		num uvs2           :  0
+		num colors         :  1596
+		num triangles      :  198
+	processing begun of mesh:  trunk
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  shipyard.container-blue.full
+		processing begun of material:  map.default.008
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture shipyard_container_blue_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 3.0113 secs
+		Custom split normals with tangents being used
+		num positions      :  216
+		num normals        :  216
+		num tangents       :  864
+		num uvs            :  432
+		num uvs2           :  0
+		num colors         :  864
+		num triangles      :  120
+	processing begun of mesh:  castle.gray-brick-round-out.obb
+		processing begun of material:  map.09 - Default.024
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_gray_brick_round_out_obb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.3643 secs
+		Custom split normals with tangents being used
+		num positions      :  718
+		num normals        :  718
+		num tangents       :  2872
+		num uvs            :  1436
+		num uvs2           :  0
+		num colors         :  2872
+		num triangles      :  362
+	processing begun of mesh:  trunk.001
+		processing begun of material:  map.09 - Default.045
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  branch3
+		processing begun of material:  map.09 - Default.048
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  branch2
+		processing begun of material:  map.09 - Default.047
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  branch1
+		processing begun of material:  map.09 - Default.046
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  scifi.power-generator.aabb
+		processing begun of material:  map.09 - Default.019
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_power_generator_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.0234 secs
+		Custom split normals with tangents being used
+		num positions      :  494
+		num normals        :  494
+		num tangents       :  1976
+		num uvs            :  988
+		num uvs2           :  0
+		num colors         :  1976
+		num triangles      :  188
+	processing begun of mesh:  Cube.014
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  Cube.013
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  Cube.015
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  generic.metal-ramp.wedge
+		processing begun of material:  map.default.003
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_metal_ramp_wedge_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 3.3318 secs
+		Custom split normals with tangents being used
+		num positions      :  126
+		num normals        :  126
+		num tangents       :  504
+		num uvs            :  252
+		num uvs2           :  0
+		num colors         :  504
+		num triangles      :  80
+	processing begun of mesh:  scifi.pipe.aabb
+		processing begun of material:  map.09 - Default.018
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_pipe_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.2649 secs
+		Custom split normals with tangents being used
+		num positions      :  423
+		num normals        :  423
+		num tangents       :  1692
+		num uvs            :  846
+		num uvs2           :  0
+		num colors         :  1692
+		num triangles      :  192
+	processing begun of mesh:  Cube.012
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  scifi.detailcube-alt.full
+		processing begun of material:  map.09 - Default.017
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_detailcube_alt_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 3.8312 secs
+		Custom split normals with tangents being used
+		num positions      :  1070
+		num normals        :  1070
+		num tangents       :  4280
+		num uvs            :  2140
+		num uvs2           :  0
+		num colors         :  4280
+		num triangles      :  574
+	processing begun of mesh:  nature.woodstack.full
+		processing begun of material:  map.09 - Default.027
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture nature_woodstack_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.8199 secs
+		Custom split normals with tangents being used
+		num positions      :  1818
+		num normals        :  1818
+		num tangents       :  7272
+		num uvs            :  3636
+		num uvs2           :  0
+		num colors         :  7272
+		num triangles      :  772
+	processing begun of mesh:  nature.tree-02.full.verysoft
+		processing begun of material:  map.09 - Default.003
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture nature_tree_02_full_verysoft_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.118 secs
+		Custom split normals with tangents being used
+		num positions      :  302
+		num normals        :  302
+		num tangents       :  1208
+		num uvs            :  604
+		num uvs2           :  0
+		num colors         :  1208
+		num triangles      :  250
+	processing begun of mesh:  nature.rocks-big.aabb
+		processing begun of material:  map.09 - Default.001
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture nature_rocks_big_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.2975 secs
+		Custom split normals with tangents being used
+		num positions      :  256
+		num normals        :  256
+		num tangents       :  1024
+		num uvs            :  512
+		num uvs2           :  0
+		num colors         :  1024
+		num triangles      :  131
+	processing begun of mesh:  Cube.006
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  Cube.007
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  Cube.008
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  Cube.009
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  scifi.detailcube.full
+		processing begun of material:  map.09 - Default.014
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_detailcube_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 3.7838 secs
+		Custom split normals with tangents being used
+		num positions      :  1070
+		num normals        :  1070
+		num tangents       :  4280
+		num uvs            :  2140
+		num uvs2           :  0
+		num colors         :  4280
+		num triangles      :  574
+	processing begun of mesh:  generic.roof.wedge
+		processing begun of material:  map.default.004
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_roof_wedge_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.6147 secs
+		Custom split normals with tangents being used
+		num positions      :  186
+		num normals        :  186
+		num tangents       :  744
+		num uvs            :  372
+		num uvs2           :  0
+		num colors         :  744
+		num triangles      :  104
+	processing begun of mesh:  scifi.ramp.wedge
+		processing begun of material:  map.09 - Default.008
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_ramp_wedge_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 3.5957 secs
+		Custom split normals with tangents being used
+		num positions      :  650
+		num normals        :  650
+		num tangents       :  2600
+		num uvs            :  1300
+		num uvs2           :  0
+		num colors         :  2600
+		num triangles      :  324
+	processing begun of mesh:  scifi.computer.obb
+		processing begun of material:  map.09 - Default.016
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_computer_obb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.1317 secs
+		Custom split normals with tangents being used
+		num positions      :  195
+		num normals        :  195
+		num tangents       :  780
+		num uvs            :  390
+		num uvs2           :  0
+		num colors         :  780
+		num triangles      :  116
+	processing begun of mesh:  Cube.010
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  Cube.011
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  castle.blue-banner.none
+		processing begun of material:  map.09 - Default.039
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_blue_banner_none_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 3.4899 secs
+		Custom split normals with tangents being used
+		num positions      :  230
+		num normals        :  230
+		num tangents       :  920
+		num uvs            :  460
+		num uvs2           :  0
+		num colors         :  920
+		num triangles      :  124
+	processing begun of mesh:  castle.torch_1.obb
+		processing begun of material:  map.09 - Default.037
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_torch_1_obb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.3347 secs
+		Custom split normals with tangents being used
+		num positions      :  347
+		num normals        :  347
+		num tangents       :  1388
+		num uvs            :  694
+		num uvs2           :  0
+		num colors         :  1388
+		num triangles      :  214
+	processing begun of mesh:  trunk.002
+		processing begun of material:  map.09 - Default.038
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  scifi.ceiling.iwedge
+		processing begun of material:  map.09 - Default.015
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_ceiling_iwedge_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.415 secs
+		Custom split normals with tangents being used
+		num positions      :  393
+		num normals        :  393
+		num tangents       :  1572
+		num uvs            :  786
+		num uvs2           :  0
+		num colors         :  1572
+		num triangles      :  194
+	processing begun of mesh:  castle.red-banner.none
+		processing begun of material:  map.09 - Default.036
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_red_banner_none_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 3.5009 secs
+		Custom split normals with tangents being used
+		num positions      :  230
+		num normals        :  230
+		num tangents       :  920
+		num uvs            :  460
+		num uvs2           :  0
+		num colors         :  920
+		num triangles      :  124
+	processing begun of mesh:  nature.ground_02.full
+		processing begun of material:  map.09 - Default.007
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture nature_ground_02_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.137 secs
+		Custom split normals with tangents being used
+		num positions      :  1500
+		num normals        :  1500
+		num tangents       :  6000
+		num uvs            :  3000
+		num uvs2           :  0
+		num colors         :  6000
+		num triangles      :  1103
+	processing begun of mesh:  nature.ground_01.full
+		processing begun of material:  map.09 - Default
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture nature_ground_01_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.695 secs
+		Custom split normals with tangents being used
+		num positions      :  566
+		num normals        :  566
+		num tangents       :  2264
+		num uvs            :  1132
+		num uvs2           :  0
+		num colors         :  2264
+		num triangles      :  563
+	processing begun of mesh:  castle.wood-barricade.obb
+		processing begun of material:  map.09 - Default.049
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_wood_barricade_obb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.8348 secs
+		Custom split normals with tangents being used
+		num positions      :  313
+		num normals        :  313
+		num tangents       :  1252
+		num uvs            :  626
+		num uvs2           :  0
+		num colors         :  1252
+		num triangles      :  154
+	processing begun of mesh:  trunk001
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  branch010
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  branch009
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  branch008
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  branch007
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  branch006
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  branch005
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  25
+		num normals        :  25
+		num tangents       :  100
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  generic.inset-blue.full
+		processing begun of material:  map.default.011
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_inset_blue_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.4305 secs
+		Custom split normals with tangents being used
+		num positions      :  140
+		num normals        :  140
+		num tangents       :  560
+		num uvs            :  280
+		num uvs2           :  0
+		num colors         :  560
+		num triangles      :  84
+	processing begun of mesh:  scifi.roof.wedge
+		processing begun of material:  map.09 - Default.010
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture scifi_roof_wedge_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.4685 secs
+		Custom split normals with tangents being used
+		num positions      :  397
+		num normals        :  397
+		num tangents       :  1588
+		num uvs            :  794
+		num uvs2           :  0
+		num colors         :  1588
+		num triangles      :  194
+	processing begun of mesh:  generic.stairs.wedge
+		processing begun of material:  map.default.000
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_stairs_wedge_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 4.8027 secs
+		Custom split normals with tangents being used
+		num positions      :  108
+		num normals        :  108
+		num tangents       :  432
+		num uvs            :  216
+		num uvs2           :  0
+		num colors         :  432
+		num triangles      :  68
+	processing begun of mesh:  generic.brown-block.full
+		processing begun of material:  map.default.007
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture generic_brown_block_full_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 5.5518 secs
+		Custom split normals with tangents being used
+		num positions      :  193
+		num normals        :  193
+		num tangents       :  772
+		num uvs            :  386
+		num uvs2           :  0
+		num colors         :  772
+		num triangles      :  172
+	processing begun of mesh:  castle.brick-arch-side.aabb
+		processing begun of material:  map.09 - Default.023
+			WARNING: unsupported node type(ShaderNodeVertexColor) will trigger baking
+			WARNING: unsupported node type(ShaderNodeMixRGB) will trigger baking
+			Baking texture, type: DIFFUSE, mapped using: BakingUV
+			processing texture castle_brick_arch_side_aabb_baked_DIFFUSE
+				texture type:  diffuseTexture, mapped using: "BakingUV"
+			Diffuse / albeto channel baked
+			bake time:  0 min, 6.9259 secs
+		Custom split normals with tangents being used
+		num positions      :  1796
+		num normals        :  1796
+		num tangents       :  7184
+		num uvs            :  3592
+		num uvs2           :  0
+		num colors         :  7184
+		num triangles      :  847
+	processing begun of mesh:  Cube.003
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  Cube.004
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+	processing begun of mesh:  Cube.005
+		processing begun of material:  default material
+		registered as also a user of material:  default material
+		num positions      :  8
+		num normals        :  8
+		num tangents       :  32
+		num uvs            :  0
+		num uvs2           :  0
+		num colors         :  0
+		num triangles      :  12
+========= Writing of JSON file started =========
+	writing mesh:  town.shop4-crnr.obb
+	writing mesh:  town.shop4-crnr.trunk
+	writing mesh:  generic.green-block.full
+	writing mesh:  town.shop3.full
+	writing mesh:  town.stairs2.wedge
+	writing mesh:  town.shop1.full
+	writing mesh:  town.stairs.wedge
+	writing mesh:  town.shop4.full
+	writing mesh:  town.shop2.full
+	writing mesh:  town.shop2-crnr.obb
+	writing mesh:  town.shop2-crnr.trunk
+	writing mesh:  shipyard.crate-wood.full
+	writing mesh:  town.chimney.aabb
+	writing mesh:  town.chimney.trunk
+	writing mesh:  generic.metal-ladder.ladder
+	writing mesh:  Cube.023
+	writing mesh:  town.street.full
+	writing mesh:  town.fire-escape-corner.aabb.soft
+	writing mesh:  town.fire-escape-corner.trunk
+	writing mesh:  shipyard.container-orange.full
+	writing mesh:  town.fire-escape-bridge.aabb.soft
+	writing mesh:  town.fire-escape-bridge.trunk
+	writing mesh:  castle.brick-small.aabb
+	writing mesh:  Cube.022
+	writing mesh:  town.shrub_01.aabb
+	writing mesh:  town.shrub_01.trunk
+	writing mesh:  scifi.ceiling-corner.obb
+	writing mesh:  Cube.017
+	writing mesh:  town.newspaperbin.aabb
+	writing mesh:  town.newspaperbin.trunk
+	writing mesh:  town.newspaperbin.limb
+	writing mesh:  shipyard.container-green.full
+	writing mesh:  generic.grass.full
+	writing mesh:  town.fire-escape-bridge-con.aabb.soft
+	writing mesh:  town.fire-escape-bridge-con.trunk
+	writing mesh:  town.fire-escape-bridge-con.limb
+	writing mesh:  generic.propane-tank.obb
+	writing mesh:  Cube.019
+	writing mesh:  Cube.021
+	writing mesh:  Cube.020
+	writing mesh:  generic.pavement.full
+	writing mesh:  town.dumpster.obb
+	writing mesh:  town.dumpster.trunk
+	writing mesh:  town.dumpster.limb
+	writing mesh:  nature.tree-01.aabb
+	writing mesh:  Cube.018
+	writing mesh:  nature.tree-03.full.verysoft
+	writing mesh:  town.firehyrdrant.aabb
+	writing mesh:  town.firehydrant.trunk
+	writing mesh:  generic.siding.full
+	writing mesh:  town.awning2.aabb
+	writing mesh:  town.awning2.trunk
+	writing mesh:  scifi.pipes.full
+	writing mesh:  town.fire-escape.ladder.soft
+	writing mesh:  Box002
+	writing mesh:  scifi.crate.full
+	writing mesh:  Cube.024
+	writing mesh:  town.fire-escape.aabb.soft
+	writing mesh:  town.fire-escape.trunk
+	writing mesh:  generic.concrete.full
+	writing mesh:  town.awning1.aabb
+	writing mesh:  town.awning.trunk
+	writing mesh:  scifi.robot-taxi.aabb
+	writing mesh:  Cube.016
+	writing mesh:  castle.brick-capped.full
+	writing mesh:  castle.brick.full
+	writing mesh:  castle.brick-arch-center.aabb
+	writing mesh:  Cube.001
+	writing mesh:  Cube.002
+	writing mesh:  scifi.ground.full
+	writing mesh:  generic.barricade.aabb
+	writing mesh:  Cube.025
+	writing mesh:  castle.stairs.wedge
+	writing mesh:  castle.gray-brick-half.aabb
+	writing mesh:  trunk
+	writing mesh:  shipyard.container-blue.full
+	writing mesh:  castle.gray-brick-round-out.obb
+	writing mesh:  trunk.001
+	writing mesh:  branch3
+	writing mesh:  branch2
+	writing mesh:  branch1
+	writing mesh:  scifi.power-generator.aabb
+	writing mesh:  Cube.014
+	writing mesh:  Cube.013
+	writing mesh:  Cube.015
+	writing mesh:  generic.metal-ramp.wedge
+	writing mesh:  scifi.pipe.aabb
+	writing mesh:  Cube.012
+	writing mesh:  scifi.detailcube-alt.full
+	writing mesh:  nature.woodstack.full
+	writing mesh:  nature.tree-02.full.verysoft
+	writing mesh:  nature.rocks-big.aabb
+	writing mesh:  Cube.006
+	writing mesh:  Cube.007
+	writing mesh:  Cube.008
+	writing mesh:  Cube.009
+	writing mesh:  scifi.detailcube.full
+	writing mesh:  generic.roof.wedge
+	writing mesh:  scifi.ramp.wedge
+	writing mesh:  scifi.computer.obb
+	writing mesh:  Cube.010
+	writing mesh:  Cube.011
+	writing mesh:  castle.blue-banner.none
+	writing mesh:  castle.torch_1.obb
+	writing mesh:  trunk.002
+	writing mesh:  scifi.ceiling.iwedge
+	writing mesh:  castle.red-banner.none
+	writing mesh:  nature.ground_02.full
+	writing mesh:  nature.ground_01.full
+	writing mesh:  castle.wood-barricade.obb
+	writing mesh:  trunk001
+	writing mesh:  branch010
+	writing mesh:  branch009
+	writing mesh:  branch008
+	writing mesh:  branch007
+	writing mesh:  branch006
+	writing mesh:  branch005
+	writing mesh:  generic.inset-blue.full
+	writing mesh:  scifi.roof.wedge
+	writing mesh:  generic.stairs.wedge
+	writing mesh:  generic.brown-block.full
+	writing mesh:  castle.brick-arch-side.aabb
+	writing mesh:  Cube.003
+	writing mesh:  Cube.004
+	writing mesh:  Cube.005
+========= Writing of JSON file completed =========
+========= end of processing =========
+elapsed time:  6 min, 35.7225 secs
